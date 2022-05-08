@@ -1,5 +1,9 @@
 {
   // Disable MD041/first-line-heading/first-line-h1 because GitHub wikis
   // provide a title based on the filename for us.
-  "MD041": false
+  "MD041": false,
+
+  // Disable MD013/line-length - Line length because line length less than
+  // 80 characters is (IMO) stupid.
+  "MD013": false
 }
