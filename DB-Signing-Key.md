@@ -41,6 +41,25 @@ Blinky does not currently support password protected keys, so you must skip the 
 
 ## Exporting the Key
 
+To export a key, we first need the Key ID.
+We can get it by using `gpg --list-secret-keys` to show all of the keys in the keyring.
+The ID is the long string of random hexadecimal characters shown above the name and comment.
+
+__Example:__
+
+```text
+-----------------------------------------
+sec   rsa4096 2022-05-08 [SC] [expires: 2026-05-07]
+      84F69420E943562187362224EA9B9B90CF691021   <------- Key ID
+uid           [ultimate] My Name (Blinky Database Signing Key) <email@example.com>
+ssb   rsa4096 2022-05-08 [E] [expires: 2026-05-07]
+```
+
+Once we have the key we can use `gpg --export-secret-keys <Key ID> > blinky-sign-db.key` to save the key data into a file named `blinky-sign-db.key`.
+This filename doesn't matter.
+
+__Example:__ `gpg --export-secret-keys 84F69420E943562187362224EA9B9B90CF691021 > blinky-sign-db.key`
+
 ## Using the Key with Blinky
 
 ## Importing the Key on Client Machines
