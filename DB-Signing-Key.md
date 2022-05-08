@@ -62,4 +62,22 @@ __Example:__ `gpg --export-secret-keys 84F69420E943562187362224EA9B9B90CF691021 
 
 ## Using the Key with Blinky
 
+The `BLINKY_SIGNING_KEY` env var points Blinky to the key file to use for signing the package database.
+This can also be accomplished with the `--signing-key` CLI flag or the `SigningKey` field in the config file. <!-- TODO: Link "config file" to the config Wiki page -->
+
+### Docker
+
+The container image is already setup to use `/sign-db.key` in the container as the signing key.
+To use your key file in Docker, you simply need to mount the file to `/sign-db.key`.
+This is achieved using `--volume <path>:/sign-db.key` in the Docker CLI or
+
+```yaml
+...
+    volumes:
+      - <filepath>:/sign-db.key
+...
+```
+
+in a `docker-compose.yaml` file.
+
 ## Importing the Key on Client Machines
