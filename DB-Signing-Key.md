@@ -30,7 +30,8 @@ GPG will ask some questions to setup the key.
 
 The key should be `RSA and RSA` with a `4096` bit-long key size.
 
-The expiration is a personal decision, it is recommended to rotate keys every so often, but you don't want it to be so often that maintaining clients becomes an issue.
+The expiration is a personal decision.
+It is recommended to use case with expirations, but you must decide how long that expiration should be according to your needs.
 
 GPG also asks for a Name, Email, and Comment.
 These can be whatever you like.
