@@ -1,9 +1,9 @@
-### Prerequisites
+## Prerequisites
 
 This wiki page uses [GnuPG (GPG)](https://gnupg.org) as the designated tool for creating PGP signatures.
 On Arch Linux this is easily installable with `pacman -S gnupg`.
 
-### Using a Safe Environment
+## Using a Safe Environment
 
 GnuPG allows users to define which directory to use for the keyring with the `GNUPGHOME` environment variable.
 We recommend that you use a separate keyring directory to avoid messing with any keys in your default keyring.
@@ -22,7 +22,7 @@ Note that if you restart your terminal, this setting will be discarded and you w
 
 You can also prepend `GNUPGHOME=<dir>` to any GPG command to set the variable for a single command (ex. `GNUPGHOME=~/.blinky-keyring gpg --list-keys`).
 
-### Creating a Signing Key
+## Creating a Signing Key
 
 Creating a key is as simple as `gpg --full-generate-key`.
 
@@ -39,8 +39,8 @@ These can be whatever you like.
 The last thing GPG asks for is a password.
 Blinky does not currently support password protected keys, so you must skip the prompt and ensure there is no password (or a blank password) on the key.
 
-### Exporting the Key
+## Exporting the Key
 
-### Using the Key with Blinky
+## Using the Key with Blinky
 
-### Importing the Key on Client Machines
+## Importing the Key on Client Machines
