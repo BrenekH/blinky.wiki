@@ -1,0 +1,5 @@
+{
+  // Disable MD041/first-line-heading/first-line-h1 because GitHub wikis
+  // provide a title based on the filename for us.
+  "MD041": false
+}
