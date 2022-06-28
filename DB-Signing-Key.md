@@ -81,3 +81,19 @@ This is achieved using `--volume <path>:/sign-db.key` in the Docker CLI or
 in a `docker-compose.yaml` file.
 
 ## Importing the Key on Client Machines
+
+As always, you should refer to the [Arch Wiki page](https://wiki.archlinux.org/title/Pacman/Package_signing#Adding_unofficial_keys) for official instructions.
+This section will simply summarize the wiki page.
+
+Client machines will first need a copy of the public PGP key on their local machine.
+The easiest way would be to use a [keyserver (Wikipedia)](https://en.wikipedia.org/wiki/Key_server_(cryptographic)) to distribute the key.
+However you could also distribute a key file to import.
+
+To create a key file, simply run `gpg --export <key id> > repo-db-public.pgp`.
+This command will export your chosen key to a binary file that can then be distributed to clients to be imported.
+
+Pacman uses the `pacman-key` command to manage its keyring.
+If using a keyserver, `pacman-key --recv-keys <key id>` will download the key and import it.
+If using a key file, `pacman-key --add /keyfile/path` will import the key.
+
+After the key has been imported, it will need to be signed by the user using `pacman-key --lsign-key <key id>`.
