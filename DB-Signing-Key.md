@@ -8,7 +8,7 @@ On Arch Linux this is easily installable with `pacman -S gnupg`.
 GnuPG allows users to define which directory to use for the keyring with the `GNUPGHOME` environment variable.
 We recommend that you use a separate keyring directory to avoid messing with any keys in your default keyring.
 
-> This isn't strictly required to create and use keys, but it can help with key identification and separation of concerns.
+> This isn't strictly required to create and use keys, but it can help with key identification and protecting your default keyring.
 
 To do this, first create a directory with the correct permissions:
 
@@ -31,7 +31,7 @@ GPG will ask some questions to setup the key.
 The key should be `RSA and RSA` with a `4096` bit-long key size.
 
 The expiration is a personal decision.
-It is recommended to use case with expirations, but you must decide how long that expiration should be according to your needs.
+It is recommended to use an expiring key, but you must decide how long the key should last according to your needs.
 
 GPG also asks for a Name, Email, and Comment.
 These can be whatever you like.
