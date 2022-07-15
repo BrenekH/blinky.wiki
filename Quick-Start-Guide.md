@@ -13,8 +13,6 @@ This is considered a bug and is being tracked in [Issue #16](https://github.com/
 
 ## Managing packages
 
-<!-- TODO: Write about uploading and deleting packages -->
-
 The easiest way to manage packages on a Blinky server is with the Blinky CLI.
 
 ### Logging in
@@ -24,6 +22,10 @@ This is done by using the `blinky login` sub-command, like so: `blinky login htt
 
 Adding the `--default` flag (`blinky login --default <url>`) will set the server that is being logged into as the default server to use for the other management sub-commands.
 Any server that is not the default will require the use of the `--server` flag.
+
+### Uploading a package
+
+### Removing a package
 
 ## Common Configuration Options
 
