@@ -25,6 +25,11 @@ Any server that is not the default will require the use of the `--server` flag.
 
 ### Uploading a package
 
+To upload a package, use `blinky upload <repo_name> <package file 1> <package file 2>`.
+Any number of packages can uploaded at once by simply specifying each file.
+
+If a file that matches the package's name with `.sig` appended at the end exists, it will be uploaded as well as a signature file for that package.
+
 ### Removing a package
 
 ## Common Configuration Options
