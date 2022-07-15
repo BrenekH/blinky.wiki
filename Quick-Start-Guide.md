@@ -3,6 +3,7 @@
 The Blinky server will automatically setup the file system for any paths in the `BLINKY_REPO_PATH` environment variable (or the `--repo-path` cli argument).
 The format of `RepoPath` is the same as that of the Linux `PATH` environment variable, each path is separated with a colon (:).
 For example, `/storage/repo1:/storage/repo2:/storage/repo3`.
+The repository name will be the last segment of the path (ex. `/storage/my_binary_repo` -> `my_binary_repo`).
 
 Currently, in order to generate the repository database, a package needs to be uploaded with `blinky upload`.
 This is considered a bug and is being tracked in [Issue #16](https://github.com/BrenekH/blinky/issues/16).
@@ -25,12 +26,15 @@ Any server that is not the default will require the use of the `--server` flag.
 
 ### Uploading a package
 
-To upload a package, use `blinky upload <repo_name> <package file 1> <package file 2>`.
+To upload a package to a repository, use `blinky upload <repo_name> <package file 1> <package file 2>`.
 Any number of packages can uploaded at once by simply specifying each file.
 
 If a file that matches the package's name with `.sig` appended at the end exists, it will be uploaded as well as a signature file for that package.
 
 ### Removing a package
+
+To remove a package from a repository, use `blinky remove <repo_name> <package name 1> <package name 2>`.
+Any number of packages can be removed at once by specifying each package name.
 
 ## Common Configuration Options
 
