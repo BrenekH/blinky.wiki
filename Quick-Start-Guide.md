@@ -10,7 +10,18 @@ This is considered a bug and is being tracked in [Issue #16](https://github.com/
 
 ## Accessing a repository
 
-<!-- TODO: Write about accessing the repository from pacman -->
+Blinky hosts all repos under the `/repo` subpath with the name and architecture (ex. `http://localhost:9000/repos/my_custom_repo/x86_64`).
+The following snippet shows the simplest configuration that can be put in `/etc/pacman.conf` to get the repository to work.
+Do note that it disables all signature checking, which reduces the security of the repository considerably.
+
+<!-- ini forces the correct syntax highlighting even though Pacman's configuration ends in '.conf' -->
+```ini
+[my_custom_repo]
+SigLevel = Never # This disables all of Pacman's builtin security checks and should not be used in production.
+Server = http://example.com/repo/$repo/$arch
+```
+
+The following sources have more information on the SigLevel of repositories: [Pacman Package Signing (Arch Wiki)](https://wiki.archlinux.org/title/Pacman/Package_signing#Configuring_pacman), [Pacman Man Pages](https://man.archlinux.org/man/pacman.conf.5#PACKAGE_AND_DATABASE_SIGNATURE_CHECKING).
 
 ## Managing packages
 
