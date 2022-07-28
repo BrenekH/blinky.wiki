@@ -46,4 +46,13 @@ Any number of packages can be removed at once by specifying each package name.
 
 ## Common Configuration Options
 
-<!-- TODO: Write about config options that a starting user may want to know about -->
+The following are some common configuration options that you may want to know about to quickly configure your Blinky instance.
+
+| Name              | ENV Var            | CLI Flag         | Description                                                                                   | Default Value   |
+|-------------------|--------------------|------------------|-----------------------------------------------------------------------------------------------|-----------------|
+| RepoPath          | BLINKY_REPO_PATH   | --repo-path      | A colon-separated list of filepaths for each Pacman repository.                               | $(pwd)/repo     |
+| HTTPPort          | BLINKY_PORT        | --http-port      | The port for the Blinky web server to bind to.                                                | 9000            |
+| ConfigDir         | BLINKY_CONFIG_DIR  | --config-dir     | The location to use for storing the database.                                                 | /var/lib/blinky |
+| RequireSignedPkgs | BLINKY_SIGNED_PKGS | --no-signed-pkgs | Whether or not to require that all packages are uploaded with an accompanying signature file. | True            |
+| APIUsername       | BLINKY_API_UNAME   | --api-uname      | The username to use to access the management API.                                             | Empty string    |
+| APIPassword       | BLINKY_API_PASSWD  | --api-passwd     | The password to use to access the management API.                                             | Empty string    |
