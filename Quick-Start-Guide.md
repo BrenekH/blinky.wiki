@@ -5,9 +5,6 @@ The format of `RepoPath` is the same as that of the Linux `PATH` environment var
 For example, `/storage/repo1:/storage/repo2:/storage/repo3`.
 The repository name will be the last segment of the path (ex. `/storage/my_binary_repo` -> `my_binary_repo`).
 
-Currently, in order to generate the repository database, a package needs to be uploaded with `blinky upload`.
-This is considered a bug and is being tracked in [Issue #16](https://github.com/BrenekH/blinky/issues/16).
-
 ## Accessing a repository
 
 Blinky hosts all repos under the `/repo` subpath with the name and architecture (ex. `http://localhost:9000/repos/my_custom_repo/x86_64`).
