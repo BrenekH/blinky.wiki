@@ -7,7 +7,7 @@ While this `unstable` version is likely to be promoted to `v1`, the design has n
 
 ### Uploading Packages
 
-`PUT /<repo_name>/package/<package_name>`
+`PUT /<repo_name>/package`
 
 The package file and the `.sig` file if applicable should be uploaded as `multipart/form-data` using the fields `package` and `signature`.
 
